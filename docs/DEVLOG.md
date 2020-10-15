@@ -6,3 +6,6 @@
 ## v0.5.0 — 2020-06-09
 - outline snapcase: generate FeatureScript helper library and base shell implementation notes in DEVLOG
 
+## v0.7.0 — 2020-10-15
+- refine snapcase: complete FeatureScript lid flange latches vents and verifier implementation notes in DEVLOG
+
