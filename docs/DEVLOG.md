@@ -9,3 +9,6 @@
 ## v0.7.0 — 2020-10-15
 - refine snapcase: complete FeatureScript lid flange latches vents and verifier implementation notes in DEVLOG
 
+## v0.9.0 — 2021-07-03
+- polish snapcase: add CLI artifact export and ESP32 sample spec implementation notes in DEVLOG
+
