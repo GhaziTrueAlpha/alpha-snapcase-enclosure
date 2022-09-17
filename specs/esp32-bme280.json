@@ -1,0 +1,15 @@
+{
+  "name": "esp32-bme280",
+  "material": "PETG",
+  "board": {"length": 58.0, "width": 32.5, "height": 18.0},
+  "clearance": 0.6,
+  "wire_allowance": 6.0,
+  "wall": 2.4,
+  "floor": 2.0,
+  "lid": 2.4,
+  "lip_height": 3.2,
+  "lip_clearance": 0.25,
+  "flange_wall": 1.6,
+  "latch": {"count": 2, "width": 9.0, "thickness": 1.6, "hook_depth": 0.6, "beam_length": 18.0, "allowable_strain": 0.018, "window_height": 4.0, "margin": 18.0},
+  "vent": {"cols": 3, "rows": 3, "slot_length": 10.0, "slot_width": 2.4, "gap_x": 4.0, "gap_y": 4.0, "edge_margin": 10.0}
+}
