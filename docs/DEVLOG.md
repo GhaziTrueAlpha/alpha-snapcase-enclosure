@@ -12,3 +12,6 @@
 ## v0.9.0 — 2021-07-03
 - polish snapcase: add CLI artifact export and ESP32 sample spec implementation notes in DEVLOG
 
+## v0.11.0 — 2022-09-26
+- expand snapcase: add Onshape workflow guide and Pico sample spec implementation notes in DEVLOG
+
