@@ -1,0 +1,15 @@
+{
+  "name": "pico-climate-node",
+  "material": "PLA",
+  "board": {"length": 52.0, "width": 21.0, "height": 14.0},
+  "clearance": 0.5,
+  "wire_allowance": 4.0,
+  "wall": 2.0,
+  "floor": 1.6,
+  "lid": 2.0,
+  "lip_height": 2.4,
+  "lip_clearance": 0.2,
+  "flange_wall": 1.2,
+  "latch": {"count": 2, "width": 8.0, "thickness": 1.2, "hook_depth": 0.5, "beam_length": 12.0, "allowable_strain": 0.02, "window_height": 3.2, "margin": 12.0},
+  "vent": {"cols": 2, "rows": 2, "slot_length": 8.0, "slot_width": 2.2, "gap_x": 4.0, "gap_y": 4.0, "edge_margin": 7.0}
+}
