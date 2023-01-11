@@ -15,3 +15,6 @@
 ## v0.11.0 — 2022-09-26
 - expand snapcase: add Onshape workflow guide and Pico sample spec implementation notes in DEVLOG
 
+## v0.13.0 — 2023-01-11
+- record snapcase: add snap-fit design rules and material notes implementation notes in DEVLOG
+
