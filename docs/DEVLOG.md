@@ -18,3 +18,6 @@
 ## v0.13.0 — 2023-01-11
 - record snapcase: add snap-fit design rules and material notes implementation notes in DEVLOG
 
+## v0.15.0 — 2023-08-19
+- expand snapcase: test dimension solver variables and FeatureScript emission implementation notes in DEVLOG
+
