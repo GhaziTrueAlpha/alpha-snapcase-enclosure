@@ -108,6 +108,10 @@ def resolve_spec(spec, fix_latch=False):
     flange_outer_w = inner_w - 2.0 * lip_clearance
     flange_inner_l = flange_outer_l - 2.0 * flange_wall
     flange_inner_w = flange_outer_w - 2.0 * flange_wall
+    if flange_outer_l <= 0 or flange_outer_w <= 0 or flange_outer_l >= inner_l or flange_outer_w >= inner_w:
+        raise SpecError("lid flange must sit inside the case inner walls")
+    if flange_inner_l < 4.0 or flange_inner_w < 4.0:
+        raise SpecError("lid flange leaves an opening smaller than 4 mm; reduce flange_wall or lip_clearance")
 
     per_side = count // 2
     if margin < latch_width / 2.0 + 4.0:
@@ -130,8 +134,11 @@ def resolve_spec(spec, fix_latch=False):
     if strain > allowable + 1e-12:
         if not fix_latch:
             raise SpecError(f"latch strain {strain:.4f} exceeds allowable {allowable:.4f}; beam_length must be at least {recommended:.2f} mm (or pass --fix-latch)")
-        beam = round(recommended + 0.05, 2)
+        beam = math.ceil(recommended * 100.0) / 100.0
         strain = strain_for(beam)
+        if strain > allowable + 1e-12:
+            beam = round(beam + 0.01, 2)
+            strain = strain_for(beam)
         fixed = True
         status = "auto_fixed"
     window_z = lid_bottom - beam
@@ -146,6 +153,9 @@ def resolve_spec(spec, fix_latch=False):
     slots = []
     vent_open = 0.0
     if not disabled:
+        required_margin = wall + lip_clearance + flange_wall + 1.0
+        if edge_margin + 1e-9 < required_margin:
+            raise SpecError(f"vent.edge_margin must be at least {required_margin:.2f} mm to clear the lid flange by 1 mm")
         total_x = cols * slot_length + (cols - 1) * gap_x
         total_y = rows * slot_width + (rows - 1) * gap_y
         avail_x = outer_l - 2.0 * edge_margin
