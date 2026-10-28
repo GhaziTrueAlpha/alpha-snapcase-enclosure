@@ -4,15 +4,15 @@
 
 **Stack:** CAD - Onshape
 
-**Status:** v0.15.0 development checkpoint (2023-08-19)
+**Status:** v0.18.0 development checkpoint (2026-10-28)
 
 ## Recent checkpoints
-- v0.10.0 (2022-09-17): snapcase: add CLI artifact export and ESP32 sample spec
-- v0.11.0 (2022-09-26): expand snapcase: add Onshape workflow guide and Pico sample spec implementation notes in DEVLOG
-- v0.12.0 (2023-01-09): snapcase: add Onshape workflow guide and Pico sample spec
 - v0.13.0 (2023-01-11): record snapcase: add snap-fit design rules and material notes implementation notes in DEVLOG
 - v0.14.0 (2023-08-09): snapcase: add snap-fit design rules and material notes
 - v0.15.0 (2023-08-19): expand snapcase: test dimension solver variables and FeatureScript emission implementation notes in DEVLOG
+- v0.16.0 (2026-09-08): snapcase: test dimension solver variables and FeatureScript emission
+- v0.17.0 (2026-10-22): snapcase: harden flange clearances vent margins and latch auto-fix
+- v0.18.0 (2026-10-28): summarize snapcase: harden CLI flag conflicts and output directory errors implementation notes in DEVLOG
 
 ## Next milestone
-- v0.16.0: snapcase: test dimension solver variables and FeatureScript emission
+- v0.19.0: snapcase: harden CLI flag conflicts and output directory errors

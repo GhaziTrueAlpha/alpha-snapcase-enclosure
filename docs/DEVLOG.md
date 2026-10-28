@@ -21,3 +21,6 @@
 ## v0.15.0 — 2023-08-19
 - expand snapcase: test dimension solver variables and FeatureScript emission implementation notes in DEVLOG
 
+## v0.18.0 — 2026-10-28
+- summarize snapcase: harden CLI flag conflicts and output directory errors implementation notes in DEVLOG
+
