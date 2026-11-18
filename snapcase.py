@@ -23,12 +23,16 @@ def build_parser():
 def main(argv=None):
     parser = build_parser()
     args = parser.parse_args(argv)
+    if args.json and args.print_fs:
+        parser.error("--json and --print-fs cannot be combined")
     try:
         spec = load_spec(args.spec)
         resolved = resolve_spec(spec, fix_latch=args.fix_latch)
         script = generate_fs(resolved)
         csv_text = export_variables_csv(resolved)
         out_dir = Path(args.out_dir)
+        if out_dir.exists() and not out_dir.is_dir():
+            raise SpecError("--out-dir exists but is not a directory: " + str(out_dir))
         out_dir.mkdir(parents=True, exist_ok=True)
         name = safe_name(resolved["name"])
         paths = [
