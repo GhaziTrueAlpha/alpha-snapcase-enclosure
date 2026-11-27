@@ -24,3 +24,6 @@
 ## v0.18.0 — 2026-10-28
 - summarize snapcase: harden CLI flag conflicts and output directory errors implementation notes in DEVLOG
 
+## v0.20.0 — 2026-11-27
+- prepare snapcase: finalize solver CLI and FeatureScript regression tests implementation notes in DEVLOG
+
