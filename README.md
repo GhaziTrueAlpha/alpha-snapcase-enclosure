@@ -1,18 +1,40 @@
 # SnapCase Studio
 
-> Makers rebuilding ESP32 sensor enclosures in Onshape waste iterations on snap-fit strain and lid-flange collisions. SnapCase Studio validates a JSON board spec, solves cantilever latch length, lays out lid vents, and emits a self-contained Onshape FeatureScript custom feature, Onshape Variables CSV and resolved build JSON.
+Makers rebuilding ESP32 sensor enclosures in Onshape waste iterations on snap-fit strain and lid-flange collisions. SnapCase Studio validates a JSON board spec, solves cantilever latch length, lays out lid vents, and emits a self-contained Onshape FeatureScript custom feature, Onshape Variables CSV and resolved build JSON.
 
-**Stack:** CAD - Onshape
+**Stack:** CAD - Onshape  
+**Edition:** Public  
+**Maintainer:** Alpha Insiders
 
-**Status:** v0.20.0 development checkpoint (2026-11-27)
+## Features
+- Check PCB clearance, wall, floor, lid flange depth and snap-fit cantilever strain before CAD work
+- Generate a self-contained FeatureScript custom feature with base shell, lid, flange, latch tabs and vent cuts
+- Export Onshape Variables CSV, resolved JSON and an optional latch auto-fix for over-stiff beams
+- Ship two sample specs plus a FeatureScript brace and literal verifier
 
-## Recent checkpoints
-- v0.15.0 (2023-08-19): expand snapcase: test dimension solver variables and FeatureScript emission implementation notes in DEVLOG
-- v0.16.0 (2026-09-08): snapcase: test dimension solver variables and FeatureScript emission
-- v0.17.0 (2026-10-22): snapcase: harden flange clearances vent margins and latch auto-fix
-- v0.18.0 (2026-10-28): summarize snapcase: harden CLI flag conflicts and output directory errors implementation notes in DEVLOG
-- v0.19.0 (2026-11-18): snapcase: harden CLI flag conflicts and output directory errors
-- v0.20.0 (2026-11-27): prepare snapcase: finalize solver CLI and FeatureScript regression tests implementation notes in DEVLOG
+## Quick start
+```bash
+python snapcase.py specs/esp32-bme280.json --out-dir out ; python snapcase.py specs/raspberry-pi-pico.json --out-dir out --json ; python tests/test_snapcase.py
+```
 
-## Next milestone
-- v1.0.0: snapcase: finalize solver CLI and FeatureScript regression tests
+## Project layout
+- `CHANGELOG.md`
+- `LICENSE`
+- `README.md`
+- `VERSION`
+- `docs/DEVLOG.md`
+- `docs/design-rules.md`
+- `docs/onshape-workflow.md`
+- `fs_codegen.py`
+- `onshape_csv.py`
+- `snap_spec.py`
+- `snapcase.py`
+- `specs/esp32-bme280.json`
+- `specs/raspberry-pi-pico.json`
+- `tests/test_snapcase.py`
+
+## Versioning
+This repository follows a versioned commit timeline: each commit in the history records a concrete milestone, starting from 0.1.0 up to v1.0.0. See `CHANGELOG.md` for the full release timeline.
+
+## License
+MIT © 2026 Alpha Insiders
